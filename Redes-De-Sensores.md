@@ -53,8 +53,3 @@ Thread:
 
 * Usado em aplicações IOT e redes de sensores
 
-*Ant:*
-
-* Protocolo de comunicação sem fio de baixa potência
-
-* Usado principalmente em dispositivos fitness e de saúde
