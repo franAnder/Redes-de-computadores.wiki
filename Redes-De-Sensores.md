@@ -51,7 +51,11 @@ Thread:
 
 *Dash7:*
 
-* Protocolo de comunicação sem fio de baixa potência e longo alcance
+* Protocolo de comunicação sem fio de baixa potência e longo alcance.
 
-* Usado em aplicações IOT e redes de sensores
+* Usado em aplicações IOT e redes de sensores.
 
+Z-Wave: 
+* Utilizado principalmente em automação residencial.
+
+* oferecendo comunicação de baixa potência e alta confiabilidade.
