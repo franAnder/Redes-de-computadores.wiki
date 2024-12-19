@@ -9,3 +9,21 @@
 * Constrained Application Protocol
 
 * Protocolo de aplicação para dispositivos com recursos limitados
+
+*MQTT:*
+
+* Transporte de Telemetria de Enfileiramento de Mensagens
+
+* Protocolo de mensagens leve para comunicação máquina a máquina (M2M)
+
+*DCCP:*
+
+* Protocolo que oferece controle de congestionamento para datagramas
+
+* Combinando características do TCP e UDP
+
+*SCTP:*
+
+* Protocolo que combina características do TCP e UDP
+
+* Oferece múltiplos fluxos de dados dentro de uma única conexão
