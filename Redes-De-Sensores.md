@@ -2,6 +2,8 @@
 
 * Baseado no padrão IEEE 802.15.4 Usado para redes de sensores de baixa potência e curto alcance.
 
+* Comunicação sem fio, destinado a aparelhos IoT e com foco em dispositivos de baixa potência
+
 *Bluetooth Low Energy (BLE):*
 
 * Variante de Bluetooth projetada para dispositivos de baixa energia Ideal para redes de sensores em aplicações de IoT
