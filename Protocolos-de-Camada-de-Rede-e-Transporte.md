@@ -1,6 +1,6 @@
 *RPL:*
 
-* Routing Protocol for Low-Power and Lossy Networks
+* Muito usado em redes IoT com IPv6
 
 * Protocolo de roteamento para redes de sensores com baixa potência e alta perda
 
