@@ -16,6 +16,10 @@
 
 * Protocolo de mensagens leve para comunicação máquina a máquina (M2M)
 
+*LoRa/LoRaWAN:*
+
+* Comunicação de longo alcance com baixo consumo de energia.
+
 *DCCP:*
 
 * Protocolo que oferece controle de congestionamento para datagramas
