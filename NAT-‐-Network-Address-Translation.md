@@ -1,4 +1,14 @@
-O NAT(Network Adress Translation), é uma técnica usada em redes de computadores para permitir que múltiplos dispositivos compartilhem um único endereço de IP PÚBLICO. Ele é muito comum em redes corporativas e domésticas que usam o IPv4.
+**O NAT(Network Adress Translation), é uma técnica usada em redes de computadores para permitir que múltiplos dispositivos compartilhem um único endereço de IP PÚBLICO. Ele é muito comum em redes corporativas e domésticas que usam o IPv4**.
 
+# Funcionamento do NAT
+Imagine que uma pessoa tem vários dispositivos como (celulares, noteboks e smart tvs) conectados a um roteador doméstico. Cada um desses dispositivos tem um endereço de IP privado (ex: 192.168.0.10, 192.168.0.11, etc..). Quando um desses dispositivos acessa a internet, o roteador ele ira:
 
+1. Substituir o IP privado pelo IP publico do roteador.
+2. Registrar qual dispositivo fez a solicitação.
+3. Quando a resposta chega da internet, o roteador direciona os dados para o dispositivo correto.
+   
+# Tipos de NAT
 
+* **Static NAT**: Um IP privado é mapeado para um IP público fixo. 
+* **Dynamic NAT**: Um IP privado é mapeado para um IP público disponível de um grupo.
+* **PAT(Port Adress Translation)**: O mais comum. Ele usa portas diferentes para distinguir conexões de vários dispositivos com o mesmo IP público.
