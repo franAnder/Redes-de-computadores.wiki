@@ -16,3 +16,7 @@ Imagine que uma pessoa tem vários dispositivos como (celulares, noteboks e smar
 * **Static NAT**: Um IP privado é mapeado para um IP público fixo. 
 * **Dynamic NAT**: Um IP privado é mapeado para um IP público disponível de um grupo.
 * **PAT(Port Adress Translation)**: O mais comum. Ele usa portas diferentes para distinguir conexões de vários dispositivos com o mesmo IP público.
+
+# O que o NAT faz
+
+Ele funciona como um "tadutor de endereço IP. Ele fica no roteador e faz a troca entre endereços IP PRIVADOS( da rede interna, como PC e celular) e um endereço publico (que aparece na internet)
