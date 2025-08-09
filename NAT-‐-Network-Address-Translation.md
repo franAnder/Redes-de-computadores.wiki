@@ -1,5 +1,9 @@
 **O NAT(Network Adress Translation), é uma técnica usada em redes de computadores para permitir que múltiplos dispositivos compartilhem um único endereço de IP PÚBLICO. Ele é muito comum em redes corporativas e domésticas que usam o IPv4**.
 
+
+# O Que é NAT
+NAT significa Network Address Translation (Tradução de Endereço de Rede). É uma tecnologia usada em redes de computadores para permitir que vários dispositivos em uma rede privada compartilhem um único endereço IP público. Isso é fundamental para lidar com a escassez de endereços IPv4 e para melhorar a segurança ao ocultar os endereços IP internos dos dispositivos conectados à internet. Em resumo, o NAT ajuda a gerenciar e aprimorar a comunicação entre dispositivos dentro de uma rede local e a internet externa.
+
 # Funcionamento do NAT
 Imagine que uma pessoa tem vários dispositivos como (celulares, noteboks e smart tvs) conectados a um roteador doméstico. Cada um desses dispositivos tem um endereço de IP privado (ex: 192.168.0.10, 192.168.0.11, etc..). Quando um desses dispositivos acessa a internet, o roteador ele ira:
 
