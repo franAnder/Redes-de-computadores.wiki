@@ -19,4 +19,4 @@ Imagine que uma pessoa tem vários dispositivos como (celulares, noteboks e smar
 
 # O que o NAT faz
 
-Ele funciona como um "tadutor de endereço IP. Ele fica no roteador e faz a troca entre endereços IP PRIVADOS( da rede interna, como PC e celular) e um endereço publico (que aparece na internet)
+Ele funciona como um "tadutor" de endereço IP. Ele fica no roteador e faz a troca entre endereços IP PRIVADOS( da rede interna, como PC e celular) e um endereço publico (que aparece na internet)
